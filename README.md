@@ -5,9 +5,8 @@ I have had a wonderful career of innovation in public safety, federal service an
 ## My Sites
 
 - [Informatics FYI, Inc.](https://informatics.fyi) - My company.
-- [The Dan CoCo Project](https://n4mati.co/) - My blog.
+- [Big Informatics](https://biginformatics.com) - Where I build.
 - [Cambigo](https://cambigo.com) - My application focused on planning, workflow, improvement for teams solving problems.
-- [Informaticists in Public Service](https://informaticist.org) - About the field of informatics and the work of informaticists.
 
 ## Languages/Tech of Interest
 
