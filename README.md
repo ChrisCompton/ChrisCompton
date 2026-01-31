@@ -10,21 +10,15 @@ I have had a wonderful career of innovation in public safety, federal service an
 
 ## Languages/Tech of Interest
 
-- [**Go**](https://go.dev/) / [Fiber](https://gofiber.io/)
+- [**Rust**](https://rust-lang.org/)
 - [**Python**](https://python.org/) / [FastAPI](https://fastapi.tiangolo.com/) | [FastMCP](https://gofastmcp.com/) | [Pandas](https://pandas.pydata.org/) | [Pydantic](https://docs.pydantic.dev/latest/) | [SQLModel](https://sqlmodel.tiangolo.com/) | [Typer](https://typer.tiangolo.com/)
-- [**TypeScript**](https://typescriptlang.org/) / [Svelte](https://svelte.dev/) | [React](https://react.dev/) | [Bun](https://bun.sh/)
-- [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) / [Node.js](https://nodejs.org/en) | [Astro](https://astro.build/) | [Next.js](https://nextjs.org/)
+- [**TypeScript**](https://typescriptlang.org/) / [Bun](https://bun.sh/) | [Astro](https://astro.build/) | [React](https://react.dev/)
 
-- [**Swift**](https://swift.org/) / [Vapor](https://vapor.codes) | [OpenAPI Generator](https://swift.org/blog/introducing-swift-openapi-generator/)
 - **Database** / [PostgreSQL](https://postgresql.org/) | [Redis](https://redis.io/) | [DuckDB](https://duckdb.org/) | [SQLite](https://sqlite.org/) | [Turso](https://turso.tech/)
 
 ## Other Frameworks/Tech
-
-- [Tailwind CSS](https://tailwindcss.com/)
-- [ChakraUI](https://chakra-ui.com/) | [DaisyUI](https://daisyui.com/)
-- [Playwright](https://playwright.dev/python/)
-- [Storybook](https://storybook.js.org/)
-- [**Ruby**](https://www.ruby-lang.org/en/) / [Rails](https://rubyonrails.org/)
-- TS / [Deno](https://deno.com/) | [Hon](https://hono.dev/)
-
+- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [Node.js](https://nodejs.org/en)
+- [Next.js](https://nextjs.org/)
+- [Go](https://go.dev/) / [Fiber](https://gofiber.io/)
 
